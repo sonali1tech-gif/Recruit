@@ -2,7 +2,7 @@ import axios from 'axios';
 import type { Candidate, CandidatesResponse, DashboardStats, JDMatchResult } from '../types';
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || 'http://localhost:5000/api',
+  baseURL: import.meta.env.VITE_API_URL || 'https://hackathon-backend-ly5y.onrender.com/api',
 });
 
 export const candidatesApi = {
